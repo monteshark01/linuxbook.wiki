@@ -1,10 +1,10 @@
 # Installing and Configuring Git in Ubuntu Linux
 **_Step 1 - Need to update your system and install git client software and extra templates_**
-``sudo apt update``
-``sudo apt install git git-extras``
+$ sudo apt update
+$ sudo apt install git git-extras
 
 _**Step 2 - Create a git directory in your computer**_
-```mkdir /home/git_folder`
+`* ``mkdir /home/git_folder`
 
 _**Step 3 - Change to git_folder and initialize it**_
 ```git init`
